@@ -1,0 +1,7 @@
+export const PRONOS = [
+  { sport: "Football", match: "France vs Suède", prono: "France gagne", confiance: 78, risque: "Moyen", points: 120, proba1: 58, probaN: 25, proba2: 17, scoreProbable: "2-1", conseil: "Bon en simple. À éviter dans un combiné trop long.", analyse: "La France est favorite grâce à une meilleure dynamique et un effectif plus complet." },
+  { sport: "Basket", match: "Lakers vs Celtics", prono: "Lakers +5.5", confiance: 72, risque: "Moyen", points: 100, proba1: 49, probaN: 0, proba2: 51, scoreProbable: "112-108", conseil: "Intéressant avec handicap.", analyse: "Match équilibré. Le handicap donne une marge de sécurité." },
+  { sport: "Tennis", match: "Alcaraz vs Sinner", prono: "Plus de 3 sets", confiance: 81, risque: "Faible", points: 140, proba1: 52, probaN: 0, proba2: 48, scoreProbable: "3-1", conseil: "Très bon choix prudent.", analyse: "Deux joueurs proches en niveau. La probabilité d’un match long est élevée." },
+  { sport: "Rugby", match: "France vs Irlande", prono: "France ou nul", confiance: 69, risque: "Moyen", points: 90, proba1: 46, probaN: 8, proba2: 46, scoreProbable: "24-21", conseil: "Choix sécurisé, mais match serré.", analyse: "Rencontre très équilibrée. Le double résultat réduit le risque." },
+  { sport: "MMA", match: "Main Event UFC", prono: "Victoire favori", confiance: 64, risque: "Élevé", points: 160, proba1: 55, probaN: 0, proba2: 45, scoreProbable: "Décision", conseil: "À éviter dans un combiné prudent.", analyse: "Sport très imprévisible. Le risque est plus élevé que sur les autres sélections." }
+];
