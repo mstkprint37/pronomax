@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "expo-status-bar": "~3.0.8",
+    "@expo/vector-icons": "latest",
+    "react-native-paper": "latest"
+  },
+  "devDependencies": {}
+}
